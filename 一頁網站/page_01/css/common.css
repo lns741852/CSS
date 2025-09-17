@@ -1,0 +1,44 @@
+/* ====== wrapper ====== */
+.wrapper-content {
+  width: 100%;
+  max-width: 1024px;
+  box-sizing: border-box; /*讓padding不影響寬度*/
+  margin: 0 auto;
+}
+
+/* ====== logo ====== */
+.logo {
+  font-family: "Fira Sans Extra Condensed", sans-serif;
+  font-size: 24px;
+  color: #000;
+  text-decoration: underline;
+}
+
+/* ====== button ====== */
+.button--link {
+  display: inline-block;
+  background-color: #000;
+  border-radius: 3px;
+  padding: 10px 20px;
+  color: white;
+  letter-spacing: 2px;
+}
+
+.button--link:hover {
+  background-color: #ffb500;
+  transition: all 0.2s;
+}
+
+/* ====== text ====== */
+.text--link {
+  letter-spacing: 3px;
+}
+
+.text--link:hover {
+  transition: all 0.2s; /* 轉場效果 */
+  color: #ffb500;
+}
+
+.text--secondary {
+  font-size: 36px;
+}

@@ -1,0 +1,15 @@
+/* 文字樣式引入 */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Fira+Sans+Extra+Condensed:ital,wght@1,700&family=Philosopher:wght@700&display=swap");
+
+body {
+  font-family: "Noto sans TC", sans-serif;
+  letter-spacing: 1px;
+  color: #333;
+  line-height: 1.4;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
